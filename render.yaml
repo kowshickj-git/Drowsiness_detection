@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: drowsiness-detection-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: API_KEY
+        sync: false
